@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420" role="img" aria-labelledby="title">
+  <title id="title">Official brochure preview</title>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#edf6ff"/>
+      <stop offset="0.48" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#cfe6ff"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" x2="1">
+      <stop offset="0" stop-color="#092b64"/>
+      <stop offset="1" stop-color="#1559ba"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="420" rx="26" fill="url(#bg)"/>
+  <rect x="28" y="28" width="304" height="364" rx="18" fill="#fff" stroke="#d5e9ff" stroke-width="3"/>
+  <path fill="#edf6ff" d="M52 270h256v78H52z"/>
+  <path fill="#d5e9ff" d="M52 348h256v20H52z"/>
+  <path fill="url(#blue)" d="M122 78h116v10H122zm-20 38h156v8H102zm28 22h100v8H130z"/>
+  <text x="180" y="190" text-anchor="middle" fill="#092b64" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700">ELEVATE</text>
+  <text x="180" y="230" text-anchor="middle" fill="#1559ba" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="800">3.0</text>
+  <path fill="#20b20f" d="M92 306c44-34 111-34 176 0-63-16-124-16-176 0z"/>
+  <path fill="#092b64" d="M88 346h184v8H88z"/>
+</svg>
